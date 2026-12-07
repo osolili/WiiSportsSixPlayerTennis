@@ -1,0 +1,7 @@
+/work/
+/build/
+*.[wW][bB][fF][sS]
+*.wbf[0-9]
+*.iso
+*.rvz
+*.dol
