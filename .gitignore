@@ -5,3 +5,17 @@
 *.iso
 *.rvz
 *.dol
+__pycache__/
+*.py[cod]
+.[eE][nN][vV]
+.[eE][nN][vV].*
+*.[pP][eE][mM]
+*.[kK][eE][yY]
+id_rsa*
+id_ed25519*
+id_ecdsa*
+*.token
+credentials.json
+secrets.json
+hosts.yml
+/local/
