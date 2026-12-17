@@ -2,7 +2,7 @@
 
 Play three on three, with a front, middle and back player on each team. The game moves the players. Each of the six people controls one racket with a Wii Remote. The match uses the court, physics, scoring and assets from your own USA Revision 1 copy of Wii Sports.
 
-The [December 2027 goal](https://github.com/osolili/SportsCompiled/blob/main/docs/roadmap.md) is to take a Raspberry Pi to a friend's house and play a full match and a rematch with six people, six remotes and TV audio at **60 displayed FPS**. Test on a physical Pi 4 first, then switch back to stock doubles on the same installation.
+The [Raspberry Pi roadmap](https://github.com/osolili/SportsCompiled/blob/main/docs/roadmap.md) targets **60 displayed FPS** with six Wii Remotes and TV audio. The Pi 4 test covers a full match, a rematch and a return to stock doubles on the same installation.
 
 The separate native executable already runs on Linux x86-64 and in ARM64 emulation. Tests have reached results with all six players returning the ball. A physical Raspberry Pi, six radio links and the timing of real swings still need testing. This is an experimental local mod for SportsCompiled.
 
